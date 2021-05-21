@@ -1,1 +1,1 @@
-### desarrollo realizado para la clase de ingeniería de software II
+desarrollo realizado para la clase de ingeniería de software II
