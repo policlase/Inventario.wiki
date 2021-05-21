@@ -8,6 +8,13 @@ El proyecto busca ser implementado en otros sistemas de inventario, su arquitect
 Permitiendo:
  * Llevar un control de vendedores
  * Llevar el control de productos de la tienda
+### Historia
+ La papelería Variedades Doña Evita buscaba solucionar sus problemas de descuadre de ventas y falta de control en el stock
+
+### Requisitos
+* Ingresar productos
+* Categorías
+* ingreso de ventas
 ### Equipo
 
 * Anderson Lozada
