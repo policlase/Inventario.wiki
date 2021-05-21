@@ -6,5 +6,5 @@
    Creación de bases de datos
    implementación por medio de c#
 ## Testeo 
-
-## Despliegue
+   test de usabilidad
+## Despliegue y Análisis
