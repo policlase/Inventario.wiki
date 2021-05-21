@@ -8,3 +8,10 @@ El proyecto busca ser implementado en otros sistemas de inventario, su arquitect
 Permitiendo:
  * Llevar un control de vendedores
  * Llevar el control de productos de la tienda
+### Equipo
+
+* Anderson Lozada
+* Juan Diego Barrera
+* Brayan Burgos
+* Yeison Ramirez
+* Ivan Numpaque
