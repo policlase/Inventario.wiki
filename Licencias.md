@@ -1,3 +1,6 @@
-* Licencia MIT  Visual Studio Community
-* Sql server express
-* Figma - No licenciado
+ licencia GPL 
+
+
+* Visual Studio Community licencia comercial
+* Sql server licencia comercial
+* Figma - EULA
