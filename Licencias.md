@@ -1,4 +1,4 @@
- ## licencia GPL 
+ ## Licencia GPL  CC BY
 
 ### licencias de programas
 
